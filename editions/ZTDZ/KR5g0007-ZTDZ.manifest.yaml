@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5g0007/ZTDZ/v1
+canonical_location: https://kanripo.org/bkk/KR5g0007/ZTDZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 太上說青玄雷令法行因地妙經
+  date: '2015-08-29 02:25:25.484396'
+  source:
+    repository: kanripo
+    path: KR5g0007
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5g0007_000-ZTDZ.yaml, hash: 'sha256:1e7854ad5e5d46fca39c1618a17c1c9026c1a1155282d3f678e3f08af7bbad37'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5g0007_000-ZTDZ.markers.yaml, hash: 'sha256:70bfeb9dfca8bfca7db96b226e9af50d4327375a332c8bc8a4f4acf137331a2c'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5g0007_SJB_000-280377b
+    span:
+    - body
+    - 0
+    - 1239
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:88cbd33887965a6f31526d70e3b7eff53f375ef58e98ee59eb8adafdec00bd1f
